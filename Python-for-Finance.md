@@ -1,0 +1,2 @@
+
+This course is intended to provide Finance majors with a working knowledge of the open source programming language Python.  The course will teach the essential aspects of coding in Python and then apply the tool to financial applications involving analytics, large datasets, and unstructured data.  The objective of the course is to provide students with a better understanding of how computers can be used to solve business problems.  Students will be required to bring their own computer to class.
